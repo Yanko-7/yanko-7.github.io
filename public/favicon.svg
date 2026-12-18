@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#006cac"/><path d="m12 13 12 14 12-14M24 27v10" fill="none" stroke="#fdfdfd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="27" r="3" fill="#a6d0b7"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Yanko</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #planet { fill: #f8f5ef; }
+      #star { fill: #ff9a42; }
+    }
+  </style>
+  <path
+    id="planet"
+    fill="#19203d"
+    transform="translate(16.5 16.5) rotate(-35)"
+    d="M-13 -4C-25 0 -17 5 0 5S25 0 13 -4
+       C16 -2.2 16.4 -.3 11.7 1A11.74 11.74 0 1 0 -11.7 1
+       C-16.4 -.3 -16 -2.2 -13 -4Z
+       M-10.36 5.5A11.74 11.74 0 0 0 10.36 5.5Q0 8.8 -10.36 5.5Z"
+  />
+  <path id="star" fill="#ff6325" d="M5 0Q6 4 10 5Q6 6 5 10Q4 6 0 5Q4 4 5 0Z"/>
+</svg>
